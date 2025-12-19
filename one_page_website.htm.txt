@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Page Website</title>
+</head>
+<body>
+
+  <!-- NAV (bookmarks) -->
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#pictures">Pictures</a> |
+    <a href="#video">Video</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <hr>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>My One-Page Website</h1>
+    <p>This website is for my HTML assignment.</p>
+    <p>It has a nav menu, images, a video, a contact form, and a footer.</p>
+  </section>
+
+  <hr>
+
+  <!-- Pictures Section -->
+  <section id="pictures">
+    <h2>Pictures</h2>
+    <p>Here are some pictures:</p>
+    <img src="image1.jpg" alt="Picture 1" width="250">
+    <img src="image2.jpg" alt="Picture 2" width="250">
+    <img src="image3.jpg" alt="Picture 3" width="250">
+  </section>
+
+  <hr>
+
+  <!-- Video Section -->
+  <section id="video">
+    <h2>Video</h2>
+    <p>Embedded video using iframe:</p>
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      title="YouTube video player"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <hr>
+
+  <!-- Contact Form -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" name="name" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email" required><br><br>
+
+      <label>Message:</label><br>
+      <textarea name="message" rows="5" required></textarea><br><br>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My One-Page Website</p>
+  </footer>
+
+</body>
+</html>
